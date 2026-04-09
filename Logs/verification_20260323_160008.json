@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-03-23T16:00:08.725538",
+  "results": {
+    "python_dependencies": true,
+    "node_dependencies": false,
+    "docker_odoo": false,
+    "folder_structure": true,
+    "script_files": true,
+    "env_files": false,
+    "documentation": true,
+    "functional_tests": false
+  },
+  "overall_passed": false
+}

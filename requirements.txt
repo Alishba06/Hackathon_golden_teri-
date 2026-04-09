@@ -1,0 +1,63 @@
+# AI Employee - Gold Tier Dependencies
+# Install with: pip install -r requirements.txt
+
+# ===========================================
+# Core dependencies (Bronze Tier)
+# ===========================================
+watchdog>=4.0.0
+
+# ===========================================
+# Gmail Watcher dependencies
+# ===========================================
+google-auth>=2.25.0
+google-auth-oauthlib>=1.2.0
+google-auth-httplib2>=0.2.0
+google-api-python-client>=2.110.0
+
+# ===========================================
+# LinkedIn Watcher dependencies
+# ===========================================
+playwright>=1.40.0
+
+# ===========================================
+# Facebook Watcher dependencies (Gold Tier)
+# ===========================================
+requests>=2.31.0
+
+# ===========================================
+# Shared utilities
+# ===========================================
+python-dotenv>=1.0.0
+
+# ===========================================
+# Optional: For better async support
+# ===========================================
+aiohttp>=3.9.0
+
+# ===========================================
+# Gold Tier: Data processing
+# ===========================================
+# For CEO Briefing generation and data analysis
+pandas>=2.0.0
+
+# ===========================================
+# Gold Tier: Testing
+# ===========================================
+# For running tests
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# ===========================================
+# Gold Tier: Docker (optional, for Odoo)
+# ===========================================
+# docker>=6.0.0  # Uncomment if using Docker SDK for Python
+
+# ===========================================
+# Gold Tier: Twitter/X integration (optional)
+# ===========================================
+# tweepy>=4.14.0  # Uncomment for Twitter integration
+
+# ===========================================
+# Gold Tier: WhatsApp integration (optional)
+# ===========================================
+# selenium>=4.15.0  # Uncomment for WhatsApp Web automation

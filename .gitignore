@@ -1,0 +1,40 @@
+# Sensitive credentials & tokens
+credentials.json
+token.json
+.env
+.env.local
+.env.*.local
+
+# Session data
+.linkedin_session/
+.whatsapp_session/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Obsidian
+.obsidian/workspace*.json
+.obsidian/app.json
+
+# Logs (optional - keep recent logs only)
+Logs/*.log
+
+# Database
+postgres-data/
+
+# IDE
+.vscode/
+.idea/
+
+# Processed state files (local only)
+.gmail_processed.json
+.linkedin_processed.json

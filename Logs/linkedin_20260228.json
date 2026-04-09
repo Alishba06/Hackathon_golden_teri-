@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2026-02-28T16:03:38.947614",
+    "action": "linkedin_post",
+    "status": "prepared",
+    "content_preview": "Testing my AI Employee LinkedIn integration! \ud83d\ude80"
+  },
+  {
+    "timestamp": "2026-02-28T21:21:15.867069",
+    "action": "linkedin_post",
+    "status": "success",
+    "content_preview": "Your post here"
+  },
+  {
+    "timestamp": "2026-02-28T21:40:49.799228",
+    "action": "linkedin_post",
+    "status": "success",
+    "content_preview": "Your post here"
+  }
+]

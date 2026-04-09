@@ -1,0 +1,70 @@
+version: '3.8'
+# AI Employee - Odoo Community Edition Docker Setup
+# Gold Tier: Self-hosted ERP for accounting integration
+#
+# Usage:
+#   docker-compose up -d odoo         # Start Odoo
+#   docker-compose logs -f odoo       # View logs
+#   docker-compose down               # Stop Odoo
+#
+# Access: http://localhost:8069
+# Default credentials: admin / admin
+# Master password: admin
+
+services:
+  odoo:
+    image: odoo:19.0
+    container_name: ai_employee_odoo
+    hostname: odoo.local
+    ports:
+      - "8069:8069"
+    volumes:
+      # Odoo data directory
+      - ./odoo-data:/var/lib/odoo
+      # Custom addons directory
+      - ./odoo-addons:/mnt/extra-addons
+      # Log directory
+      - ./odoo-logs:/var/log/odoo
+    environment:
+      # Odoo admin password (change in production!)
+      - ODOO_ADMIN_PASSWORD=admin
+      # Database connection - Odoo will create the database automatically
+      - HOST=db
+      - USER=odoo
+      - PASSWORD=odoo
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - ai_employee_network
+
+  # PostgreSQL database for Odoo
+  db:
+    image: postgres:15
+    container_name: ai_employee_odoo_db
+    hostname: db.local
+    environment:
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+      - POSTGRES_DB=postgres  # Default database for connection
+    volumes:
+      - ./postgres-data:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks:
+      - ai_employee_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odoo -d postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+networks:
+  ai_employee_network:
+    driver: bridge
+
+# Volumes are created automatically in the project directory:
+# - odoo-data/      : Odoo application data
+# - odoo-addons/    : Custom modules (create this folder)
+# - odoo-logs/      : Odoo logs
+# - postgres-data/  : Database data

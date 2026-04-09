@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "facebook": {
+      "command": "node",
+      "args": [
+        "G:\\ALISHBA VVC\\governor house work\\governor-house-quater-4-work\\start-hackthons\\hackathon_0_part_1\\AI_Employee_Vault\\mcp_servers\\facebook_mcp\\index.js"
+      ],
+      "env": {
+        "FACEBOOK_PAGE_ID": "your_page_id_here",
+        "FACEBOOK_ACCESS_TOKEN": "your_access_token_here",
+        "INSTAGRAM_ACCOUNT_ID": "your_ig_account_id_here",
+        "LOG_LEVEL": "info",
+        "FACEBOOK_API_VERSION": "v18.0"
+      }
+    }
+  }
+}
